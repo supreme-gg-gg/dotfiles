@@ -1,0 +1,9 @@
+# Add identity and any employer-specific settings in ~/.gitconfig.local.
+[tag]
+	sort = version:refname
+[pull]
+	rebase = true
+[core]
+    excludesfile = ~/.config/git/ignore
+[include]
+    path = ~/.gitconfig.local

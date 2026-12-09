@@ -1,0 +1,77 @@
+{
+  "default_open_behavior": "new_window",
+  "cli_default_open_behavior": "new_window",
+  "diff_view_style": "unified",
+  "git": {
+    "diff_base": "head",
+    "show_stage_restore_buttons": true,
+    "hunk_style": "staged_hollow",
+    "inline_blame": {
+      "show_commit_summary": true,
+      "location": "inline"
+    },
+    "disable_git": false,
+    "enable_status": true
+  },
+  "terminal": {
+    "show_count_badge": true,
+    "starts_open": true,
+    "dock": "right"
+  },
+  "edit_predictions": {
+    "provider": "copilot",
+    "copilot": {
+      "prediction_debounce": 75
+    }
+  },
+  "agent_servers": {
+    "antigravity-acp": {
+      "type": "registry"
+    },
+    "github-copilot-cli": {
+      "type": "registry"
+    }
+  },
+  "disable_ai": false,
+  "project_panel": {
+    "dock": "left"
+  },
+  "outline_panel": {
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "dock": "left"
+  },
+  "agent": {
+    "threads_sidebar": {
+      "position": "right"
+    },
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "git_panel": {
+    "file_icons": false,
+    "tree_view": true,
+    "dock": "left"
+  },
+  "vim_mode": true,
+  "minimap": {
+    "show": "never"
+  },
+  "auto_indent_on_paste": true,
+  "format_on_save": "on",
+  "base_keymap": "VSCode",
+  "icon_theme": {
+    "mode": "light",
+    "light": "Material Icon Theme",
+    "dark": "Material Icon Theme"
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "dark",
+    "light": "Dracula Light (Alucard",
+    "dark": "Dracula"
+  }
+}

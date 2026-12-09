@@ -1,0 +1,22 @@
+# Personal defaults. Credentials, project trust, and hook approvals stay local.
+model_reasoning_effort = "medium"
+
+[tui]
+session_picker_view = "dense"
+status_line = ["model-with-reasoning", "context-remaining", "five-hour-limit", "weekly-limit", "estimated-thread-cost"]
+status_line_use_colors = true
+resume_cwd = "session"
+theme = "dracula"
+sidebar_width_percent = 48
+
+[desktop]
+followUpQueueMode = "steer"
+conversationDetailMode = "STEPS_PROSE"
+ambient-suggestions-enabled = true
+
+[marketplaces.ponytail]
+source_type = "git"
+source = "https://github.com/DietrichGebert/ponytail.git"
+
+[plugins."ponytail@ponytail"]
+enabled = true
