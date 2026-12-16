@@ -1,5 +1,5 @@
 # Dotfiles
 
-Personal settings for Neovim, Vim, Zsh (Oh My Zsh + Powerlevel10k), tmux, kitty, Git, Zed, Claude Code, Codex, and Cursor.
+Personal settings for Neovim, Vim, Zsh, tmux, kitty, Git, Zed, Herdr, Claude Code, Codex, and Cursor for moving between laptops.
 
-- [Setup skill](.agents/skills/setup-dotfiles/SKILL.md)
+[Setup skill](.agents/skills/setup-dotfiles/SKILL.md)
