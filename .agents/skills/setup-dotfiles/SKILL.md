@@ -22,6 +22,10 @@ profiles, and symlinks before writing.
 | `.config/nvim/` | Neovim's active config directory, reported by `stdpath('config')`. Keep `init.lua`, its Lua modules, and the plugin lockfile together. |
 | `.vimrc` | The user Vim config. Confirm the path if the platform uses a different default. |
 | `.zshrc` | The active Zsh startup directory, usually the home directory or `ZDOTDIR`. Machine-specific shell additions can use `~/.zshrc.local`. |
+| `.p10k.zsh` | Powerlevel10k prompt config, next to `.zshrc`. `.zshrc` uses Powerlevel10k only when it is installed in Oh My Zsh's custom themes; the plugins it lists (`fzf-tab`, `zsh-autosuggestions`, `zsh-syntax-highlighting`, `zsh-history-substring-search`) live in Oh My Zsh's custom plugins. |
+| `.config/zsh/kubernetes.zsh` | Opt-in Kubernetes shortcuts. Copy it and add `source ~/.config/zsh/kubernetes.zsh` to `~/.zshrc.local` only on machines that use Kubernetes. |
+| `.tmux.conf` | The user tmux config. Its plugins load through tpm, cloned to `~/.tmux/plugins/tpm`. |
+| `.config/kitty/` | kitty's config directory. Keep `kitty.conf` with the `dracula.conf` and `diff.conf` it uses. |
 | `.gitconfig` and `.config/git/ignore` | The user Git config and the ignore file it references. Identity and other local preferences can use `~/.gitconfig.local`. |
 | `.claude/settings.json` | Claude Code's user settings, respecting `CLAUDE_CONFIG_DIR` when set. |
 | `.codex/config.toml` | Codex's user config, respecting `CODEX_HOME` when set. |

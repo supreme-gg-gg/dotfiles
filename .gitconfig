@@ -5,5 +5,7 @@
 	rebase = true
 [core]
     excludesfile = ~/.config/git/ignore
+[alias]
+	graph = log --graph --oneline
 [include]
     path = ~/.gitconfig.local

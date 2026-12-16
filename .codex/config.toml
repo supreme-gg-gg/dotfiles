@@ -1,5 +1,6 @@
 # Personal defaults. Credentials, project trust, and hook approvals stay local.
 model_reasoning_effort = "medium"
+approvals_reviewer = "auto_review"
 
 [tui]
 session_picker_view = "dense"
